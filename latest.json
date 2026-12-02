@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-11-30T21:51:37.121Z",
+  "updatedAt": "2026-12-02T14:17:19.089Z",
   "bundles": [
     {
       "platform": "android",
-      "version": "1.0.299",
-      "url": "https://github.com/asammitte/climbing-guide-ota/releases/download/ota-v1.0.299/bundle-1.0.299.zip",
-      "checksum": "79079dffec6b515d4e7cf50af6b3328e078ff10fe1c298803e7494a576127345384cdc88814f55a6e732f46106f4e08cd080a318af3226feb8d31e95752833f99c77eca24c6eef8d46597c3fb90e8a2ab0e12c20213aec83b1726e8590154fd82bad74f1adfc29daca5058d830452f4914254830994063f95606831c0c067be368994d296e8085fde396728751379a381ed8023f729e77fc9b216ea69bb024ea1777ec0e39848125a0e60ea53fb28458f7557c71b85055d1fe0e3e9894493bad7a404b747115754de15893d130c45fe7ee0b0f035e8e7c1606e2da6c61f3ededa46dc7209411889630c3607fb9eec6be2edd3b931667c940b29442ea68b97a41",
-      "sessionKey": "TswRDCzvGPcgd3TQX9tSZw==:YrY5rZOq2brDwqK7xxJ8TQin9vxtYQTxFLwW2LV5EPtEH+R5xYFdsaENlwokCIg2F2n6IJzVV2lmM3ArltyqOyayIfPtlRLo1O3ePhIMNXr253xf2mPsm7Vg0cumdVUFP/RwMQ6fELrLvs4V6V9QEoAfkwgTZR5BZRlrvceuppVtD1j6k9WPN7eNjK9kDdpeSb1YiEpMpmePbYpUnqy7GnL9li2XsayKIL3Pz7XNUrpYph7c1hUAvGDDEediQBnIOQIq5K3k4FnwBW6TgiuaD10B+jQ/v3tlSuPIM7PQBOassjpsi5l/3H2eFcb5Texa+QzYTxYhWzCm5iXV3tP3mA==",
+      "version": "1.0.301",
+      "url": "https://github.com/asammitte/climbing-guide-ota/releases/download/ota-v1.0.301/bundle-1.0.301.zip",
+      "checksum": "15fabd53a21c2f6732209f14a179163499989f50f8e823187a100e582f64a143a4de09231821514f19d78b2dce43b9094b203d6eeca6fd7f5cf0d80b0cf53c324931a12e09017686c5a7965da12f323a6eed93722bf2d80c502ab2bbcb4fa67f00b75c4367e0264b3187a873a1ee833e246e15a53c1242e00f8c2af3bf319ce981833d2e8edc0ece377d4701b46cce8dc6e883fb7e0e64148ffcadb8a6e764f1fd4c94f3d8be560ee7f415f428baecca183bc27f2c79a3e00cb265de83716ada2891e63920715e217fe9d080f12db49fad12dea8c379ed86f4f6d266c54aafb3d28b1cdbfb795b7b5e661be7cf25945c147d5f8f0fde5ee273c65f3500b0049c",
+      "sessionKey": "Oo3jRJn2OfeymIU/o8DARA==:EeqVQoJMXCzxAJvVZfrggqy03AzYq/gAtgMB325Js65PnSY5C0EwN2PJ3McyXrmhApjz6HVd5gbjCzi7jSDktPnvFwJIDDeOKcx2J7Sb/FLXFh6VFd8kbaqY1xoFV4YXr06bFgl7DXh/V9OdR4bJdRK1qe6EbeLDifsDZ1vcNwh3Lyk6qmN7VfkbwrB+IX9MByoh8qBrijb15ATLQ4sOVmWPqL4YE4dsXM8k+gMoSD7WbjlWJW2KQdSPjEt1J6Bzrg944dUG8LOjsfijuhhuZkLr4PFpuvTkZUFy9c3iSfHtaj/N9gkyI/P6mI9HMyBWohFoQlDtMO94R0M2iRyaVw==",
       "nativeVersion": "1.0.297",
       "minNativeVersion": "1.0.297",
       "notes": "",
@@ -14,10 +14,10 @@
     },
     {
       "platform": "ios",
-      "version": "1.0.299",
-      "url": "https://github.com/asammitte/climbing-guide-ota/releases/download/ota-v1.0.299/bundle-1.0.299.zip",
-      "checksum": "79079dffec6b515d4e7cf50af6b3328e078ff10fe1c298803e7494a576127345384cdc88814f55a6e732f46106f4e08cd080a318af3226feb8d31e95752833f99c77eca24c6eef8d46597c3fb90e8a2ab0e12c20213aec83b1726e8590154fd82bad74f1adfc29daca5058d830452f4914254830994063f95606831c0c067be368994d296e8085fde396728751379a381ed8023f729e77fc9b216ea69bb024ea1777ec0e39848125a0e60ea53fb28458f7557c71b85055d1fe0e3e9894493bad7a404b747115754de15893d130c45fe7ee0b0f035e8e7c1606e2da6c61f3ededa46dc7209411889630c3607fb9eec6be2edd3b931667c940b29442ea68b97a41",
-      "sessionKey": "TswRDCzvGPcgd3TQX9tSZw==:YrY5rZOq2brDwqK7xxJ8TQin9vxtYQTxFLwW2LV5EPtEH+R5xYFdsaENlwokCIg2F2n6IJzVV2lmM3ArltyqOyayIfPtlRLo1O3ePhIMNXr253xf2mPsm7Vg0cumdVUFP/RwMQ6fELrLvs4V6V9QEoAfkwgTZR5BZRlrvceuppVtD1j6k9WPN7eNjK9kDdpeSb1YiEpMpmePbYpUnqy7GnL9li2XsayKIL3Pz7XNUrpYph7c1hUAvGDDEediQBnIOQIq5K3k4FnwBW6TgiuaD10B+jQ/v3tlSuPIM7PQBOassjpsi5l/3H2eFcb5Texa+QzYTxYhWzCm5iXV3tP3mA==",
+      "version": "1.0.301",
+      "url": "https://github.com/asammitte/climbing-guide-ota/releases/download/ota-v1.0.301/bundle-1.0.301.zip",
+      "checksum": "15fabd53a21c2f6732209f14a179163499989f50f8e823187a100e582f64a143a4de09231821514f19d78b2dce43b9094b203d6eeca6fd7f5cf0d80b0cf53c324931a12e09017686c5a7965da12f323a6eed93722bf2d80c502ab2bbcb4fa67f00b75c4367e0264b3187a873a1ee833e246e15a53c1242e00f8c2af3bf319ce981833d2e8edc0ece377d4701b46cce8dc6e883fb7e0e64148ffcadb8a6e764f1fd4c94f3d8be560ee7f415f428baecca183bc27f2c79a3e00cb265de83716ada2891e63920715e217fe9d080f12db49fad12dea8c379ed86f4f6d266c54aafb3d28b1cdbfb795b7b5e661be7cf25945c147d5f8f0fde5ee273c65f3500b0049c",
+      "sessionKey": "Oo3jRJn2OfeymIU/o8DARA==:EeqVQoJMXCzxAJvVZfrggqy03AzYq/gAtgMB325Js65PnSY5C0EwN2PJ3McyXrmhApjz6HVd5gbjCzi7jSDktPnvFwJIDDeOKcx2J7Sb/FLXFh6VFd8kbaqY1xoFV4YXr06bFgl7DXh/V9OdR4bJdRK1qe6EbeLDifsDZ1vcNwh3Lyk6qmN7VfkbwrB+IX9MByoh8qBrijb15ATLQ4sOVmWPqL4YE4dsXM8k+gMoSD7WbjlWJW2KQdSPjEt1J6Bzrg944dUG8LOjsfijuhhuZkLr4PFpuvTkZUFy9c3iSfHtaj/N9gkyI/P6mI9HMyBWohFoQlDtMO94R0M2iRyaVw==",
       "nativeVersion": "1.0.101",
       "minNativeVersion": "1.0.101",
       "notes": "",
